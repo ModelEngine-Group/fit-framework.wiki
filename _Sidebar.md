@@ -1,3 +1,3 @@
 - [[首页|Home]]
 - 设计文档
-  - [[模板|template]]
+  - [[模板|design-docs/template]]
